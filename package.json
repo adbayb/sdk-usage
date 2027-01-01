@@ -19,7 +19,7 @@
 		"watch": "stack watch"
 	},
 	"devDependencies": {
-		"@adbayb/stack": "3.6.0"
+		"@adbayb/stack": "3.10.3"
 	},
 	"devEngines": {
 		"packageManager": {

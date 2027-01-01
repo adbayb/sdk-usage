@@ -50,12 +50,12 @@
 	},
 	"dependencies": {
 		"@open-vanilla/visitor": "^1.0.0",
-		"@swc/core": "^1.16.22"
+		"@swc/core": "^1.16.32"
 	},
 	"devDependencies": {
 		"@types/node": "26.6.6",
-		"quickbundle": "3.2.2",
-		"vitest": "5.1.0"
+		"quickbundle": "3.2.4",
+		"vitest": "5.1.2"
 	},
 	"engines": {
 		"node": ">=22.5.0"
